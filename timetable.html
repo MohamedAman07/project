@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>Optimized Timetable</h2>
+    <table border="1">
+      <tr>
+        <th>Teacher</th><th>Subject</th><th>Classroom</th><th>Day</th><th>Timeslot</th>
+      </tr>
+      {% for row in timetable %}
+      <tr>
+        <td>{{ row.teacher }}</td>
+        <td>{{ row.subject }}</td>
+        <td>{{ row.classroom }}</td>
+        <td>{{ row.day }}</td>
+        <td>{{ row.timeslot }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    <p><a href="/">Add more</a></p>
+  </body>
+</html>
